@@ -1,1 +1,0 @@
-Welcome to the at_cmd_pic_micro_sms wiki!
