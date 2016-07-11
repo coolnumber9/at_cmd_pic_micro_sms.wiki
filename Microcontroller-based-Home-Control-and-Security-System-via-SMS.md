@@ -3,8 +3,10 @@ This project intends to control the on / off switching of home appliances via SM
 
 Furthermore, an alarm or monitoring system is also connected to the PIC16F628. Whenever the alarm system will be triggered, the home server mobile phone sends an SMS to the user concerning the status of the alarm system as well as his/her home.
 
-You may watch the demo video below:
-[Demo Video](https://vimeo.com/174199450)
+You may watch the demo video here:[Demo Video](https://vimeo.com/174199450)
+[![Vimeo screenshot](https://github.com/coolnumber9/at_cmd_pic_micro_sms/blob/master/images/VimeoScreenshot.png)](https://vimeo.com/174199450 "Home Control and Security System via SMS - Click to watch.")
+
+[![Little red ridning hood](http://i.imgur.com/7YTMFQp.png)](https://vimeo.com/3514904 "Little red riding hood - Click to Watch!")
 
 -
 Kristoffer Dominic Amora (a.k.a coolnumber9)
