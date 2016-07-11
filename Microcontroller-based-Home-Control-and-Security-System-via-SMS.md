@@ -6,7 +6,5 @@ Furthermore, an alarm or monitoring system is also connected to the PIC16F628. W
 You may watch the demo video here:[Demo Video](https://vimeo.com/174199450)
 [![Vimeo screenshot](https://github.com/coolnumber9/at_cmd_pic_micro_sms/blob/master/images/VimeoScreenshot.png)](https://vimeo.com/174199450 "Home Control and Security System via SMS - Click to watch.")
 
-[![Little red ridning hood](http://i.imgur.com/7YTMFQp.png)](https://vimeo.com/3514904 "Little red riding hood - Click to Watch!")
-
 -
 Kristoffer Dominic Amora (a.k.a coolnumber9)
